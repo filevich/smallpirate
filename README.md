@@ -6,6 +6,8 @@ Se acuerdan de SmallPirate? El original, el del 2009? (que posteriormente sería
 
 # Cómo correrlo
 
+> ⚠️ **Importante**: No funciona en MacOS (arm64)
+
 ## Opión 1: usando `docker compose`
 
 Bajarse este [docker-compose.yml](https://raw.githubusercontent.com/filevich/smallpirate/refs/heads/main/docker-compose.yml) y ejecutar `docker compose up`. Luego, acceder a [http://localhost:8000/install.php](http://localhost:8000/install.php) para completar la instalación como se muestra a continuación.
